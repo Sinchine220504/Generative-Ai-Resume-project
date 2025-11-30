@@ -35,7 +35,7 @@ An **AI-powered resume analysis tool** built using Python that extracts text fro
 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/Pushpamkumar/devops_project.git
+git clone  https://github.com/Sinchine220504/Generative-Ai-Resume-project.git
 cd devops_project
 ```
 
@@ -104,9 +104,9 @@ docker run -p 8501:8501 ai-resume-analyzer
 
 ## 🧑‍💻 Author
 
-**Pushpam Kumar**
-GitHub: [Pushpamkumar](https://github.com/Pushpamkumar)
-Project Repository: [AI Resume Analyzer](https://github.com/Pushpamkumar/devops_project)
+**Sinchine Das**
+GitHub: [Sinchine Das](https://github.com/Sinchine220504)
+Project Repository: [AI Resume Analyzer]((https://github.com/Sinchine220504/Generative-Ai-Resume-project))
 
 ---
 
